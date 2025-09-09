@@ -1,0 +1,27 @@
+[
+{
+  "directory": "/home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/build",
+  "command": "/usr/bin/g++   -g -fopenmp -std=gnu++1z -o CMakeFiles/RayTracing.dir/main.cpp.o -c /home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/main.cpp",
+  "file": "/home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/main.cpp"
+},
+{
+  "directory": "/home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/build",
+  "command": "/usr/bin/g++   -g -fopenmp -std=gnu++1z -o CMakeFiles/RayTracing.dir/Vector.cpp.o -c /home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/Vector.cpp",
+  "file": "/home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/Vector.cpp"
+},
+{
+  "directory": "/home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/build",
+  "command": "/usr/bin/g++   -g -fopenmp -std=gnu++1z -o CMakeFiles/RayTracing.dir/Scene.cpp.o -c /home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/Scene.cpp",
+  "file": "/home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/Scene.cpp"
+},
+{
+  "directory": "/home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/build",
+  "command": "/usr/bin/g++   -g -fopenmp -std=gnu++1z -o CMakeFiles/RayTracing.dir/BVH.cpp.o -c /home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/BVH.cpp",
+  "file": "/home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/BVH.cpp"
+},
+{
+  "directory": "/home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/build",
+  "command": "/usr/bin/g++   -g -fopenmp -std=gnu++1z -o CMakeFiles/RayTracing.dir/Renderer.cpp.o -c /home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/Renderer.cpp",
+  "file": "/home/anucg/Desktop/COMP8610_2024_HW4_U7456888/ass4/code_v3/Renderer.cpp"
+}
+]
